@@ -60,7 +60,7 @@ public interface Sized{
     int getWidth();
     int setWidth();
     
-    default void setRelativeSize(){
+    default void setRelativeSize(int x){
       .....
     }
   }
@@ -70,8 +70,8 @@ public interface Sized{
   
   public void static main(String args[]){
     Monster m = new Monster();
-    m.rotateBy(180);
-    m.moveVertically(10);
+    m.move(180);
+    m.setRelativeSize(10);
   }
   ```
 
